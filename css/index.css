@@ -163,7 +163,17 @@
     height: calc(100% - 24px);
     box-shadow: 0 6px 20px rgba(31, 58, 38, 0.06);
 }
+.hero__categories ul li a {          /* dòng 165: chữ lớn hơn, dòng 166: đổi màu chữ */
+    font-size: 18px;
+    color: var(--eco-ink);
+    transition: background-color .2s ease, color .2s ease, transform .2s ease;
+}
 
+.hero__categories ul li a:hover {    /* dòng 171: khi rê chuột vào */
+    color: var(--eco-green);         /* dòng 172: chữ xanh lá */
+    background: var(--eco-mint);     /* dòng 173: nền xanh nhạt */
+    transform: translateX(6px);      /* dòng 174: dịch sang phải */
+}
 .eco-fav h4 {
     font-size: 20px;
     font-weight: 900;
