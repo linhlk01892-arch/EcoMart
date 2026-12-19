@@ -80,7 +80,7 @@ window.ECCO_PRODUCTS = [
         "tags": [
             "Trái cây"
         ],
-        "featured": false,
+        "featured": true,
         "discount": 0,
         "units": [
             {
@@ -136,7 +136,7 @@ window.ECCO_PRODUCTS = [
         "tags": [
             "Thịt tươi sống"
         ],
-        "featured": false,
+        "featured": true,
         "discount": 0,
         "units": [
             {
@@ -170,7 +170,7 @@ window.ECCO_PRODUCTS = [
         "tags": [
             "Thịt tươi sống"
         ],
-        "featured": false,
+        "featured": true,
         "discount": 0,
         "units": [
             {
@@ -204,7 +204,7 @@ window.ECCO_PRODUCTS = [
         "tags": [
             "Thịt tươi sống"
         ],
-        "featured": false,
+        "featured": true,
         "discount": 0,
         "units": [
             {
@@ -243,7 +243,7 @@ window.ECCO_PRODUCTS = [
         "tags": [
             "Thịt tươi sống"
         ],
-        "featured": false,
+        "featured": true,
         "discount": 0,
         "units": [
             {
@@ -277,7 +277,7 @@ window.ECCO_PRODUCTS = [
         "tags": [
             "Hải sản tươi"
         ],
-        "featured": false,
+        "featured": true,
         "discount": 0,
         "units": [
             {
@@ -314,7 +314,7 @@ window.ECCO_PRODUCTS = [
         "tags": [
             "Hải sản tươi"
         ],
-        "featured": false,
+        "featured": true,
         "discount": 0,
         "units": [
             {
@@ -382,7 +382,7 @@ window.ECCO_PRODUCTS = [
         "tags": [
             "Hải sản tươi"
         ],
-        "featured": false,
+        "featured": true,
         "discount": 0,
         "units": [
             {
@@ -450,7 +450,7 @@ window.ECCO_PRODUCTS = [
         "tags": [
             "Thịt tươi sống"
         ],
-        "featured": false,
+        "featured": true,
         "discount": 0,
         "units": [
             {
@@ -1203,7 +1203,7 @@ window.ECCO_PRODUCTS = [
         "tags": [
             "Trái cây"
         ],
-        "featured": false,
+        "featured": true,
         "discount": 0,
         "units": [
             {
@@ -1230,7 +1230,7 @@ window.ECCO_PRODUCTS = [
         "tags": [
             "Trái cây"
         ],
-        "featured": false,
+        "featured": true,
         "discount": 0,
         "units": [
             {
@@ -1257,7 +1257,7 @@ window.ECCO_PRODUCTS = [
         "tags": [
             "Trái cây"
         ],
-        "featured": false,
+        "featured": true,
         "discount": 0,
         "units": [
             {
@@ -1284,7 +1284,7 @@ window.ECCO_PRODUCTS = [
         "tags": [
             "Trái cây"
         ],
-        "featured": false,
+        "featured": true,
         "discount": 0,
         "units": [
             {
@@ -1311,7 +1311,7 @@ window.ECCO_PRODUCTS = [
         "tags": [
             "Trái cây"
         ],
-        "featured": false,
+        "featured": true,
         "discount": 0,
         "units": [
             {
@@ -1338,7 +1338,7 @@ window.ECCO_PRODUCTS = [
         "tags": [
             "Trái cây"
         ],
-        "featured": false,
+        "featured": true,
         "discount": 0,
         "units": [
             {
@@ -1365,7 +1365,7 @@ window.ECCO_PRODUCTS = [
         "tags": [
             "Trái cây"
         ],
-        "featured": false,
+        "featured": true,
         "discount": 0,
         "units": [
             {
@@ -1392,7 +1392,7 @@ window.ECCO_PRODUCTS = [
         "tags": [
             "Trái cây"
         ],
-        "featured": false,
+        "featured": true,
         "discount": 0,
         "units": [
             {
